@@ -1,0 +1,85 @@
+
+/*
+ * File: styles.css
+ * Purpose: Defines the visual appearance of the extension popup.
+ */
+
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #f4f4f5;
+  background: #101014;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 300px;
+  min-height: 320px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.popup {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.eyebrow {
+  color: #a78bfa;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+h1 {
+  margin: 0;
+  font-size: 25px;
+  letter-spacing: -0.05em;
+}
+
+.intro {
+  color: #a1a1aa;
+  font-size: 12px;
+  margin: -4px 0 4px;
+  line-height: 1.5;
+}
+
+.status {
+  padding: 10px 12px;
+  border: 1px solid #303039;
+  border-radius: 10px;
+  color: #d4d4d8;
+  font-size: 12px;
+}
+
+.primary,
+.secondary {
+  border: 0;
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-weight: 700;
+}
+
+.primary {
+  color: #17121f;
+  background: #c4b5fd;
+}
+
+.secondary {
+  color: #f4f4f5;
+  background: #292932;
+}
+
+.footnote {
+  color: #a1a1aa;
+  font-size: 11px;
+  text-align: center;
+}
